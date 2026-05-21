@@ -1,0 +1,4 @@
+# Automazioni gestite dall'interfaccia di Home Assistant (per singolo cliente).
+# Home Assistant riscrive questo file: NON metterci automazioni della base,
+# usa la cartella automations/ per quelle versionate.
+[]

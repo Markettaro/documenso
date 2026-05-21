@@ -1,0 +1,36 @@
+# Tema white-label. Cambia questi colori per re-skinnare l'intera UI per
+# cliente, oppure tieni questo come default della distribuzione.
+brand:
+  # Palette principale del brand.
+  primary-color: "#0B5FFF"
+  accent-color: "#FF7A00"
+  dark-primary-color: "#0B5FFF"
+  light-primary-color: "#5B8DEF"
+
+  # Testo.
+  primary-text-color: "#1A1A2E"
+  secondary-text-color: "#5A5A72"
+  text-primary-color: "#FFFFFF"
+  disabled-text-color: "#9A9AAE"
+
+  # Sfondi.
+  primary-background-color: "#F4F6FB"
+  secondary-background-color: "#FFFFFF"
+  card-background-color: "#FFFFFF"
+  divider-color: "rgba(0,0,0,0.08)"
+
+  # Header e barra laterale.
+  app-header-background-color: "#0B5FFF"
+  app-header-text-color: "#FFFFFF"
+  sidebar-background-color: "#FFFFFF"
+  sidebar-text-color: "#1A1A2E"
+  sidebar-icon-color: "#5A5A72"
+  sidebar-selected-background-color: "#EAF1FF"
+  sidebar-selected-icon-color: "#0B5FFF"
+  sidebar-selected-text-color: "#0B5FFF"
+
+  # Stato e controlli.
+  paper-item-icon-color: "#5A5A72"
+  paper-item-icon-active-color: "#0B5FFF"
+  state-icon-active-color: "#0B5FFF"
+  switch-checked-color: "#0B5FFF"

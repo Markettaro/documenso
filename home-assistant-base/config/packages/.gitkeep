@@ -1,0 +1,4 @@
+# I file .yaml in questa cartella vengono uniti nella configurazione tramite
+# `packages: !include_dir_named packages`. Usali per raggruppare feature della
+# base (es. sensori_base.yaml, notifiche.yaml). La cartella deve esistere
+# anche se vuota: questo file la mantiene tracciata da git.

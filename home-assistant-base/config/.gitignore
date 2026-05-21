@@ -1,0 +1,16 @@
+# Segreti del singolo impianto - non versionare mai.
+secrets.yaml
+
+# File generati a runtime da Home Assistant.
+.storage/
+.cloud/
+deps/
+tts/
+*.log
+*.log.*
+home-assistant.log*
+*.db
+*.db-shm
+*.db-wal
+.HA_VERSION
+.uuid

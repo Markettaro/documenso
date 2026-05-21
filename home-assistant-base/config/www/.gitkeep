@@ -1,0 +1,3 @@
+# Risorse statiche servite da Home Assistant su /local/ (es. logo del brand,
+# immagini delle dashboard). Metti qui i file e referenziali come
+# /local/nome-file. Questo file mantiene la cartella tracciata da git.

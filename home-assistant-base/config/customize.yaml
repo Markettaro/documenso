@@ -1,0 +1,5 @@
+# Personalizzazioni per entita' (nomi, icone, ecc.).
+# Esempio:
+# light.soggiorno:
+#   friendly_name: "Luce soggiorno"
+#   icon: mdi:floor-lamp

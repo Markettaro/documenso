@@ -1,0 +1,52 @@
+# =============================================================================
+# Home Assistant - configurazione base (master per distribuzione white-label)
+# =============================================================================
+# Questo file e' VERSIONATO ed e' uguale per tutte le installazioni.
+# I valori specifici del singolo impianto (nome, posizione, token) stanno in
+# secrets.yaml, che NON e' versionato: su ogni Mini PC copia
+# secrets.yaml.example in secrets.yaml e compila i valori.
+# =============================================================================
+
+homeassistant:
+  name: !secret instance_name
+  latitude: !secret home_latitude
+  longitude: !secret home_longitude
+  elevation: !secret home_elevation
+  time_zone: !secret time_zone
+  unit_system: metric
+  currency: EUR
+  country: IT
+  customize: !include customize.yaml
+  # Punto di estensione: ogni feature della base puo' stare in un file dentro
+  # packages/ (vedi packages/.gitkeep).
+  packages: !include_dir_named packages
+
+# Abilita il set standard di integrazioni (frontend, history, mobile_app, ...).
+default_config:
+
+# Branding white-label: carica i temi personalizzati da themes/.
+frontend:
+  themes: !include_dir_merge_named themes
+
+# Mantiene limitato il database locale sui dispositivi della flotta.
+recorder:
+  purge_keep_days: 30
+
+logger:
+  default: warning
+
+# Automazioni: quelle gestite da UI (per singolo cliente) restano separate da
+# quelle versionate nella base (cartella automations/).
+automation ui: !include automations.yaml
+automation manual: !include_dir_merge_list automations/
+
+script: !include scripts.yaml
+scene: !include scenes.yaml
+
+# Se i dispositivi sono dietro un reverse proxy (es. Nginx, Nabu Casa),
+# scommenta e adatta:
+# http:
+#   use_x_forwarded_for: true
+#   trusted_proxies:
+#     - 127.0.0.1
+#     - ::1

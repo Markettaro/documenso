@@ -1,0 +1,12 @@
+# Automazione versionata della base: applica il tema white-label come tema
+# predefinito ad ogni avvio (vale per gli utenti su "Tema scelto dal backend").
+- id: apply_brand_theme
+  alias: "Branding: applica tema predefinito"
+  trigger:
+    - platform: homeassistant
+      event: start
+  action:
+    - service: frontend.set_theme
+      data:
+        name: brand
+  mode: single
